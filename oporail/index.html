@@ -1,0 +1,250 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+<meta charset="UTF-8"/>
+<meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+<title>OpoRail — Prepara tu oposición de transporte</title>
+<meta name="description" content="La plataforma de referencia para preparar oposiciones del sector ferroviario y transporte en España. Tests, temarios y novedades de FGV, Renfe, Metro y más."/>
+<link rel="preconnect" href="https://fonts.googleapis.com"/>
+<link href="https://fonts.googleapis.com/css2?family=Syne:wght@400;600;700;800&family=Instrument+Sans:wght@300;400;500&display=swap" rel="stylesheet"/>
+<link rel="stylesheet" href="css/main.css"/>
+</head>
+<body>
+
+<nav class="nav">
+  <div class="nav-inner">
+    <a href="index.html" class="logo">
+      <span class="logo-icon">🚆</span>
+      <span class="logo-text">Opo<strong>Rail</strong></span>
+    </a>
+    <div class="nav-links">
+      <a href="oposiciones/index.html">Oposiciones</a>
+      <a href="blog/index.html">Blog</a>
+      <a href="#test">Test gratis</a>
+      <a href="#contacto" class="btn-nav">Contacto</a>
+    </div>
+    <button class="nav-burger" onclick="toggleMenu()">☰</button>
+  </div>
+  <div class="nav-mobile" id="nav-mobile">
+    <a href="oposiciones/index.html">Oposiciones</a>
+    <a href="blog/index.html">Blog</a>
+    <a href="#test">Test gratis</a>
+    <a href="#contacto">Contacto</a>
+  </div>
+</nav>
+
+<section class="hero">
+  <div class="hero-bg"></div>
+  <div class="container">
+    <div class="hero-badge">🇪🇸 Sector Transportes España</div>
+    <h1 class="hero-title">Tu plaza de<br/><em>maquinista empieza aquí</em></h1>
+    <p class="hero-sub">Tests, temarios y novedades para preparar las oposiciones de FGV, Renfe, Metro de Madrid, EMT y más. Todo en un solo lugar.</p>
+    <div class="hero-actions">
+      <a href="#test" class="btn-primary">Hacer test gratis →</a>
+      <a href="oposiciones/index.html" class="btn-secondary">Ver oposiciones</a>
+    </div>
+    <div class="hero-stats">
+      <div class="stat"><strong>14+</strong><span>Oposiciones</span></div>
+      <div class="stat-div"></div>
+      <div class="stat"><strong>3.400+</strong><span>Plazas activas</span></div>
+      <div class="stat-div"></div>
+      <div class="stat"><strong>100%</strong><span>Gratuito</span></div>
+    </div>
+  </div>
+</section>
+
+<section class="opos-section">
+  <div class="container">
+    <div class="section-header">
+      <h2>Oposiciones disponibles</h2>
+      <p>Selecciona tu oposición y empieza a prepararte</p>
+    </div>
+    <div class="opos-grid">
+      <a href="oposiciones/fgv.html" class="opo-card">
+        <div class="opo-icon">🚋</div>
+        <div class="opo-info">
+          <h3>FGV — Maquinista</h3>
+          <p>Ferrocarrils de la Generalitat Valenciana · 99 plazas</p>
+          <div class="opo-tags">
+            <span class="tag tag-green">Convocatoria activa</span>
+            <span class="tag">Valencia · Alicante</span>
+          </div>
+        </div>
+        <span class="opo-arrow">→</span>
+      </a>
+      <a href="oposiciones/renfe-maquinista.html" class="opo-card">
+        <div class="opo-icon">🚄</div>
+        <div class="opo-info">
+          <h3>Renfe — Maquinista</h3>
+          <p>Grupo Renfe · 550 plazas 2026</p>
+          <div class="opo-tags">
+            <span class="tag tag-green">Convocatoria activa</span>
+            <span class="tag">Nacional</span>
+          </div>
+        </div>
+        <span class="opo-arrow">→</span>
+      </a>
+      <a href="oposiciones/renfe-comercial.html" class="opo-card">
+        <div class="opo-icon">🎫</div>
+        <div class="opo-info">
+          <h3>Renfe — Operador Comercial</h3>
+          <p>Grupo Renfe · 600 plazas 2026</p>
+          <div class="opo-tags">
+            <span class="tag tag-green">Convocatoria activa</span>
+            <span class="tag">Nacional</span>
+          </div>
+        </div>
+        <span class="opo-arrow">→</span>
+      </a>
+      <a href="oposiciones/metro-madrid.html" class="opo-card">
+        <div class="opo-icon">🚇</div>
+        <div class="opo-info">
+          <h3>Metro de Madrid — Maquinista</h3>
+          <p>Metro de Madrid · Convocatoria periódica</p>
+          <div class="opo-tags">
+            <span class="tag">Madrid</span>
+            <span class="tag">34.000-45.000€/año</span>
+          </div>
+        </div>
+        <span class="opo-arrow">→</span>
+      </a>
+      <a href="oposiciones/emt-madrid.html" class="opo-card">
+        <div class="opo-icon">🚌</div>
+        <div class="opo-info">
+          <h3>EMT Madrid — Conductor</h3>
+          <p>EMT Madrid · 369 incorporaciones en 2024</p>
+          <div class="opo-tags">
+            <span class="tag tag-green">Convocatoria anual</span>
+            <span class="tag">Madrid</span>
+          </div>
+        </div>
+        <span class="opo-arrow">→</span>
+      </a>
+      <a href="oposiciones/index.html" class="opo-card opo-card-more">
+        <div class="opo-icon">+</div>
+        <div class="opo-info">
+          <h3>Ver todas las oposiciones</h3>
+          <p>Adif, FGC, Euskotren, Metro Barcelona, EMT Valencia y más</p>
+        </div>
+        <span class="opo-arrow">→</span>
+      </a>
+    </div>
+  </div>
+</section>
+
+<section class="test-section" id="test">
+  <div class="container">
+    <div class="section-header light">
+      <h2>Pon a prueba tus conocimientos</h2>
+      <p>Test de muestra gratuito. Sin registro, sin trampa.</p>
+    </div>
+    <div class="test-widget">
+      <div id="test-start">
+        <div class="test-intro">
+          <p>Responde 5 preguntas de muestra sobre señalización ferroviaria y normativa básica. En las páginas de cada oposición encontrarás tests completos con todo el temario.</p>
+          <button class="btn-primary" onclick="startTest()">Empezar test →</button>
+        </div>
+      </div>
+      <div id="test-body" style="display:none"></div>
+      <div id="test-result" style="display:none"></div>
+    </div>
+  </div>
+</section>
+
+<section class="blog-section">
+  <div class="container">
+    <div class="section-header">
+      <h2>Últimas novedades</h2>
+      <a href="blog/index.html" class="section-link">Ver todo el blog →</a>
+    </div>
+    <div class="blog-grid">
+      <a href="blog/renfe-2026-convocatoria.html" class="blog-card blog-card-featured">
+        <div class="blog-meta"><span class="blog-tag">Renfe</span><span class="blog-date">Mayo 2026</span></div>
+        <h3>Renfe 2026: 1.410 plazas convocadas entre maquinistas, comerciales y mantenimiento</h3>
+        <p>Todo lo que necesitas saber sobre la mayor convocatoria ferroviaria del año. Plazos, requisitos y cómo prepararte.</p>
+        <span class="blog-read">Leer más →</span>
+      </a>
+      <div class="blog-list">
+        <a href="blog/fgv-2025-99-plazas.html" class="blog-item">
+          <div class="blog-meta"><span class="blog-tag">FGV</span><span class="blog-date">Abr 2026</span></div>
+          <h4>FGV convoca 99 plazas de maquinista para antes del verano</h4>
+        </a>
+        <a href="blog/metro-madrid-salario.html" class="blog-item">
+          <div class="blog-meta"><span class="blog-tag">Metro</span><span class="blog-date">Mar 2026</span></div>
+          <h4>¿Cuánto cobra un maquinista de Metro de Madrid en 2026?</h4>
+        </a>
+        <a href="blog/psicotecnicos-guia.html" class="blog-item">
+          <div class="blog-meta"><span class="blog-tag">Guía</span><span class="blog-date">Mar 2026</span></div>
+          <h4>Guía definitiva para superar los psicotécnicos ferroviarios</h4>
+        </a>
+        <a href="blog/temario-comun.html" class="blog-item">
+          <div class="blog-meta"><span class="blog-tag">Temario</span><span class="blog-date">Feb 2026</span></div>
+          <h4>Temario común entre FGV, Renfe y Metro: lo que comparten</h4>
+        </a>
+      </div>
+    </div>
+  </div>
+</section>
+
+<section class="cta-section">
+  <div class="container">
+    <div class="cta-box">
+      <h2>¿No sabes por dónde empezar?</h2>
+      <p>Cuéntanos qué oposición te interesa y te enviamos una guía de preparación personalizada.</p>
+      <div class="cta-form" id="contacto">
+        <input type="email" placeholder="Tu correo electrónico" class="cta-input" id="cta-email"/>
+        <select class="cta-select" id="cta-opo">
+          <option value="">Oposición que te interesa</option>
+          <option>FGV Maquinista</option>
+          <option>FGV Regulador</option>
+          <option>Renfe Maquinista</option>
+          <option>Renfe Operador Comercial</option>
+          <option>Renfe Mantenimiento</option>
+          <option>Metro de Madrid</option>
+          <option>EMT Madrid</option>
+          <option>Otra</option>
+        </select>
+        <button class="btn-primary" onclick="submitCTA()">Quiero la guía →</button>
+      </div>
+      <p class="cta-note" id="cta-msg"></p>
+    </div>
+  </div>
+</section>
+
+<footer class="footer">
+  <div class="container">
+    <div class="footer-grid">
+      <div class="footer-brand">
+        <div class="logo"><span class="logo-icon">🚆</span><span class="logo-text">Opo<strong>Rail</strong></span></div>
+        <p>La plataforma de referencia para preparar oposiciones del sector transportes en España.</p>
+      </div>
+      <div class="footer-col">
+        <h4>Oposiciones</h4>
+        <a href="oposiciones/fgv.html">FGV</a>
+        <a href="oposiciones/renfe-maquinista.html">Renfe Maquinista</a>
+        <a href="oposiciones/renfe-comercial.html">Renfe Comercial</a>
+        <a href="oposiciones/metro-madrid.html">Metro Madrid</a>
+        <a href="oposiciones/index.html">Ver todas</a>
+      </div>
+      <div class="footer-col">
+        <h4>Recursos</h4>
+        <a href="blog/index.html">Blog</a>
+        <a href="blog/psicotecnicos-guia.html">Guía psicotécnicos</a>
+        <a href="blog/temario-comun.html">Temario común</a>
+      </div>
+      <div class="footer-col">
+        <h4>OpoRail</h4>
+        <a href="#contacto">Contacto</a>
+        <a href="#">Aviso legal</a>
+        <a href="#">Privacidad</a>
+      </div>
+    </div>
+    <div class="footer-bottom">
+      <p>© 2026 OpoRail · Hecho con ❤️ para opositores del sector transportes</p>
+    </div>
+  </div>
+</footer>
+
+<script src="js/main.js"></script>
+</body>
+</html>
